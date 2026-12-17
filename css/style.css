@@ -1691,3 +1691,9 @@ a {
     transform: none !important;
     animation: none !important;
 }
+
+
+/* FIX: Always show skill progress bars */
+.skills-grid [data-skill-fill] {
+    transform: scaleX(1) !important;
+}
